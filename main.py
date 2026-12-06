@@ -7,6 +7,8 @@ production to /output/entry.txt. No network, no dependencies.
 
 import os
 
+# The joke only lands because the bot never blames a person: it blames the pipeline, then files the paperwork against itself.
+
 EXCUSE = (
     "The deploy went out because CI said green. "
     "CI was green. Production was not. "
